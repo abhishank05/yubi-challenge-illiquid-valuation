@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools==75.1.0", "wheel==0.44.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yubi-challenge-illiquid-valuation"
+version = "1.0.0"
+description = "Yubi Engineering Campus Challenge Problem 2: Illiquid Asset Valuation & LW-CQR Uncertainty Calibration"
+readme = "README.md"
+requires-python = "==3.11.*"
+dependencies = [
+    "google-genai==1.47.0",
+    "numpy==1.26.4",
+    "scipy==1.13.1",
+    "pandas==2.2.2",
+    "scikit-learn==1.5.1",
+    "pydantic==2.9.2",
+    "fastapi==0.115.0",
+    "uvicorn==0.30.6",
+    "pytest==8.3.3",
+    "httpx==0.28.1",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-v"

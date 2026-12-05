@@ -1,0 +1,10 @@
+google-genai==1.47.0
+numpy==1.26.4
+scipy==1.13.1
+pandas==2.2.2
+scikit-learn==1.5.1
+pydantic==2.9.2
+fastapi==0.115.0
+uvicorn==0.30.6
+pytest==8.3.3
+httpx==0.28.1

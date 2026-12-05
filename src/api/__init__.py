@@ -1,0 +1,1 @@
+"""Thread-safe FastAPI microservice."""
