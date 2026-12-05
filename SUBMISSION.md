@@ -2,11 +2,11 @@
 
 **Candidate Name:** Abhishek Shankaran
 
-**Institution & Roll Identifier:** College of Engineering, Guindy, Anna University | [Roll Number]
+**Institution & Roll Identifier:** College of Engineering, Guindy, Anna University | 2023103029
 
-**GitHub Repository Link:** [Public GitHub Repository URL]
+**GitHub Repository Link:** https://github.com/abhishank05/yubi-challenge-illiquid-valuation
 
-**Target Commit Hash:** [Exact 7-to-40 character Git SHA]
+**Target Commit Hash:** Final HEAD SHA recorded in submission form (verified codebase at `c3d2e56`)
 
 ## 1. Problem Definition
 Illiquid corporate bonds and private placements suffer from sparse transaction prints, stale historical prices, and opaque covenants. Direct price regression fails due to pull-to-par decay, coupon discontinuities, and rate sensitivity. The core systems challenge is building a deterministic, generalizable engine that estimates fair clean/dirty valuations alongside mathematically valid, heteroscedastic confidence intervals that widen under staleness, credit stress, and out-of-distribution (OOD) exposure.
